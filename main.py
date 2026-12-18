@@ -1,7 +1,7 @@
 import os
 
 TEXT = (
-    "Final ruling: whoever screenshots this argument for evidence "
+    "Final ruling: whoever screenshots this thread for evidence "
     "loses; court adjourned, snacks are now in session."
 )
 
